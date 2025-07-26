@@ -32,7 +32,7 @@ header{
     max-width: 1200px;
     background-image: url(imagen/banner2.jpg);
     background-size: cover;
-    height: 160px;
+    height: 190px;
     position: relative;
 }
 
@@ -70,5 +70,86 @@ footer img{
 width: 40px;
 display: inline-block;
 padding: 7px;
-
 }
+
+.contenedor{
+    max-width: 880px;
+    margin: 25px auto;
+    background-color: brown;
+}
+
+.contenedor .fondo{
+    background: url(imagen/universidad.jpeg);
+    padding-top: 58%;
+    position: relative;
+    background-size: 100%;
+}
+
+.contenedor .fondo .elemento{
+    width: 32%;
+    height: 15%;
+    border-radius: 20px;
+    border: 1px dotted   rgb(129, 241, 176);
+    position: absolute;
+}
+
+.contenedor .fondo .elemento:hover{
+    background-color: rgba(233, 94, 94, 0.103);
+    transform: scale(1.2);
+    transition: all 1s;
+}
+
+.uno{
+    top:  8%;
+    left: 5%;
+}
+
+.contenedor .fondo .elemento.dos{
+    top: 19%;
+    left: 38%;
+    width: 25%;
+}
+
+.contenedor .fondo .elemento.tres{
+    top: 10%;
+    left: 65%;
+    width: 33%;
+}
+
+.contenedor .fondo .elemento.cuatro{
+    top: 35%;
+    left: 13%;
+    width: 25%;
+}
+
+.contenedor .fondo .elemento.cinco{
+    top: 41%;
+    left: 58%;
+    width: 35%;
+}
+
+.contenedor .fondo .elemento.seis{
+    top: 62%;
+    left: 7%;
+    width: 40%;
+}
+
+.contenedor .fondo .elemento.siete{
+    top: 65%;
+    left: 64%;
+    width: 30%;
+}
+
+.contenedor .fondo .elemento.ocho img{
+    position: absolute;
+    top: 5%;
+    right: 45%;
+    width: 85px;
+}
+
+.ocho{
+    width: 70px;
+    bottom: 30%;
+    left: 40%;
+}
+
