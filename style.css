@@ -30,11 +30,18 @@ img{
 }
 header{
     max-width: 1200px;
+    width: 100%;
     background-image: url(imagen/banner2.jpg);
     background-size: cover;
-    height: 190px;
+    height: 250px;
     position: relative;
+    position: fixed;
+    z-index: 1;
 }
+
+ main (
+    padding-top: 15.625rem
+)
 
 .titulo{
 display: flex;
@@ -153,13 +160,13 @@ padding: 7px;
     left: 40%;
 }
 
-.left img{
+.left {
     float: left;
     width: 310px;
     padding: 20px 40px; 
 }
 
-.right image{
+.right {
     float: right;
     width: 310px;
     padding: 20px 40px;
@@ -168,4 +175,16 @@ padding: 7px;
 .clear {
     clear: both;
 }
+
+.centrar{
+    width: 50%;
+    margin: 30px auto;
+    rotate: translate(50px, 100px);
+    transform: scale(1.2);
+    filter: sepia();
+    transition: all 2s;
+}
+
+
+
 
