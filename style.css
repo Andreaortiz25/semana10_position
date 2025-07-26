@@ -153,3 +153,19 @@ padding: 7px;
     left: 40%;
 }
 
+.left img{
+    float: left;
+    width: 310px;
+    padding: 20px 40px; 
+}
+
+.right image{
+    float: right;
+    width: 310px;
+    padding: 20px 40px;
+}
+
+.clear {
+    clear: both;
+}
+
